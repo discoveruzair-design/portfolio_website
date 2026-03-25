@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-foreground: var(--foreground);
+  --color-foreground-muted: var(--foreground-muted);
+  --color-foreground-subtle: var(--foreground-subtle);
+  --color-border: var(--border);
+  --color-border-subtle: var(--border-subtle);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent-muted: var(--accent-muted);
+  --color-button: var(--button-bg);
+  --color-button-hover: var(--button-bg-hover);
+  --font-sans: var(--font-manrope);
+
+  --animate-grid-mask: grid-mask 20s linear infinite;
+
+  @keyframes grid-mask {
+
+    0%,
+    100% {
+      mask-position: 0% 0%;
+    }
+
+    50% {
+      mask-position: 100% 100%;
+    }
+  }
+}
+
+:root {
+  --background: #ececec;
+  --surface: #F9F9F8;
+  --surface-subtle: #e2e2e2;
+  --surface-elevated: #FFFFFF;
+  --foreground: #181817;
+  --foreground-muted: #52525B;
+  --foreground-subtle: #A1A1AA;
+  --border: rgba(0, 0, 0, 0.1);
+  --border-subtle: rgba(0, 0, 0, 0.06);
+  --accent: #2563EB;
+  --accent-foreground: #FFFFFF;
+  --accent-muted: #DBEAFE;
+  --button-bg: rgba(0, 0, 0, 0.06);
+  --button-bg-hover: rgba(0, 0, 0, 0.12);
+}
+
+.dark,
+[data-theme="dark"] {
+  --background: #181817;
+  --surface: #1E1E1D;
+  --surface-subtle: #2A2A29;
+  --surface-elevated: #1F1F1F;
+  --foreground: #FAFAFA;
+  --foreground-muted: #A1A1AA;
+  --foreground-subtle: #71717A;
+  --border: rgba(255, 255, 255, 0.1);
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --accent: #3B82F6;
+  --accent-foreground: #FFFFFF;
+  --accent-muted: #1E3A5F;
+  --button-bg: rgba(255, 255, 255, 0.08);
+  --button-bg-hover: rgba(255, 255, 255, 0.15);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-foreground: var(--foreground);
+  --color-foreground-muted: var(--foreground-muted);
+  --color-foreground-subtle: var(--foreground-subtle);
+  --color-border: var(--border);
+  --color-border-subtle: var(--border-subtle);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent-muted: var(--accent-muted);
+  --color-button: var(--button-bg);
+  --color-button-hover: var(--button-bg-hover);
+  --font-sans: var(--font-manrope);
+}
+
+* {
+  border-color: var(--border);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-manrope), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--accent-foreground);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-instrument-serif), serif;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.15;
+}
+
+a,
+button,
+[role="button"],
+input,
+textarea,
+select {
+  cursor: none;
+}
+
+@media (pointer: coarse) {
+
+  a,
+  button,
+  [role="button"],
+  input,
+  textarea,
+  select {
+    cursor: auto;
+  }
+}
+
+
+@utility radial-gradient-mask {
+  mask-image: radial-gradient(799px, #ffffff6b, #0000);
+  -webkit-mask-image: radial-gradient(799px, #ffffff6b, #0000);
+}

@@ -96,30 +96,33 @@ export function WorkDetailContent({ project, nextProject }: WorkDetailContentPro
 
           <motion.div
             variants={fadeUpVariants}
-            className="flex flex-wrap gap-8 mb-12 pb-8 border-b border-border-subtle"
+            className="grid lg:grid-cols-2 gap-12 mb-12 pb-8 border-b border-border-subtle"
           >
-            <div>
-              <p className="text-xs text-foreground-subtle uppercase tracking-wider mb-1">Role</p>
-              <p className="text-foreground font-medium">{project.role}</p>
+            <div className="relative aspect-square lg:aspect-auto rounded-lg overflow-hidden bg-surface-subtle order-2 lg:order-1">
+              <Image
+                src={project.image}
+                alt={project.title}
+                fill
+                className="object-cover"
+                priority
+              />
             </div>
-            <div>
-              <p className="text-xs text-foreground-subtle uppercase tracking-wider mb-1">Timeline</p>
-              <p className="text-foreground font-medium">{project.timeline}</p>
+            <div className="order-1 lg:order-2 flex flex-col justify-center">
+              <div className="flex flex-wrap gap-8">
+                <div>
+                  <p className="text-xs text-foreground-subtle uppercase tracking-wider mb-1">Role</p>
+                  <p className="text-foreground font-medium">{project.role}</p>
+                </div>
+                <div>
+                  <p className="text-xs text-foreground-subtle uppercase tracking-wider mb-1">Timeline</p>
+                  <p className="text-foreground font-medium">{project.timeline}</p>
+                </div>
+                <div>
+                  <p className="text-xs text-foreground-subtle uppercase tracking-wider mb-1">Tools</p>
+                  <p className="text-foreground">{project.tools.join(', ')}</p>
+                </div>
+              </div>
             </div>
-            <div>
-              <p className="text-xs text-foreground-subtle uppercase tracking-wider mb-1">Tools</p>
-              <p className="text-foreground">{project.tools.join(', ')}</p>
-            </div>
-          </motion.div>
-
-          <motion.div variants={fadeUpVariants} className="relative aspect-video rounded-lg overflow-hidden mb-14 bg-surface-subtle">
-            <Image
-              src={project.image}
-              alt={project.title}
-              fill
-              className="object-cover"
-              priority
-            />
           </motion.div>
 
           <motion.div variants={fadeUpVariants} className="mb-12">

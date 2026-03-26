@@ -32,7 +32,7 @@ export const projects: Project[] = [
       'Designing for niche spiritual communities requires deep cultural and psychological empathy.',
       'Iterative KPI analysis from MVP stage ensures alignment with business growth goals.',
     ],
-    image: '/Rise Up Kings.png',
+    image: '/Rise-Up-Kings.png',
     color: 'from-amber-600 to-orange-700',
     link: 'https://www.behance.net/uzairsultan2', // Placeholder - Update with specific link later
   },
